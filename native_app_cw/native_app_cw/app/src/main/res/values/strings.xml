@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">🏔️ M-Hike</string>
+    <string name="add_hike_title">➕ Add New Hike</string>
+    <string name="edit_hike_title">✏️ Edit Hike</string>
+    <string name="hike_name_hint">*🏔️ Hike name (e.g. Snowdon)</string>
+    <string name="location_hint">*📍 Location (e.g. Wales)</string>
+    <string name="date_hint">*📅 Select date:</string>
+    <string name="parking_available_question">*🅿️ Parking available?</string>
+    <string name="yes">✅ Yes</string>
+    <string name="no">❌ No</string>
+    <string name="length_hint">*📏 Length (km)</string>
+    <string name="difficulty_hint">*⚡ Difficulty</string>
+    <string name="description_hint">📝 Description (Optional)</string>
+    <string name="save_hike_button">💾 SAVE HIKE</string>
+    <string name="update_hike_button">✅ UPDATE</string>
+    <string name="delete_hike_button">🗑️ DELETE</string>
+
+    <!-- Observation Strings -->
+    <string name="add_observation_title">➕ Add Observation</string>
+    <string name="edit_observation_title">✏️ Edit Observation</string>
+    <string name="observation_hint">*👁️ Observation content</string>
+    <string name="time_hint">*⏰ Time</string>
+    <string name="comments_hint">💬 Comments (Optional)</string>
+    <string name="save_observation_button">💾 SAVE OBSERVATION</string>
+
+    <!-- Detail Labels -->
+    <string name="hike_details">📋 Hike Details</string>
+    <string name="observations">👁️ Observations</string>
+    <string name="no_observations">No observations yet</string>
+    <string name="empty_hike_list">📝 No hikes yet\nTap + to add one!</string>
+
+    <!-- Actions -->
+    <string name="edit">✏️ Edit</string>
+    <string name="delete">🗑️ Delete</string>
+    <string name="view_observations">👁️ View observations</string>
+    <string name="add_observation">➕ Add observation</string>
+
+    <!-- Confirmation -->
+    <string name="confirm_delete_title">⚠️ Confirm Delete</string>
+    <string name="confirm_delete_hike">Are you sure you want to delete this hike?</string>
+    <string name="confirm_delete_observation">Are you sure you want to delete this observation?</string>
+    <string name="confirm_reset_db">Are you sure you want to delete ALL data?</string>
+
+    <!-- Success Messages -->
+    <string name="hike_saved">✅ Hike saved!</string>
+    <string name="hike_updated">✅ Hike updated!</string>
+    <string name="hike_deleted">🗑️ Hike deleted!</string>
+    <string name="observation_saved">✅ Observation saved!</string>
+    <string name="observation_updated">✅ Observation updated!</string>
+    <string name="observation_deleted">🗑️ Observation deleted!</string>
+
+    <!-- Search -->
+    <string name="search_hint">🔍 Search by name, location...</string>
+</resources>

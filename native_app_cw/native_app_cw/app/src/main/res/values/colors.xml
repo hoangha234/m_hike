@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Color System -->
+    <!-- Primary Colors - Green theme for nature/hiking -->
+    <color name="md_theme_light_primary">#2E7D32</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#A5D6A7</color>
+    <color name="md_theme_light_onPrimaryContainer">#1B5E20</color>
+
+    <!-- Secondary Colors - Blue for water/sky -->
+    <color name="md_theme_light_secondary">#1976D2</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#BBDEFB</color>
+    <color name="md_theme_light_onSecondaryContainer">#0D47A1</color>
+
+    <!-- Tertiary Colors - Brown for earth/mountain -->
+    <color name="md_theme_light_tertiary">#6D4C41</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#D7CCC8</color>
+    <color name="md_theme_light_onTertiaryContainer">#3E2723</color>
+
+    <!-- Error Colors -->
+    <color name="md_theme_light_error">#D32F2F</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#FFCDD2</color>
+    <color name="md_theme_light_onErrorContainer">#B71C1C</color>
+
+    <!-- Background Colors -->
+    <color name="md_theme_light_background">#F5F5F5</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+
+    <!-- Surface Colors -->
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+    <color name="md_theme_light_surfaceVariant">#E0E0E0</color>
+    <color name="md_theme_light_onSurfaceVariant">#424242</color>
+
+    <!-- Outline -->
+    <color name="md_theme_light_outline">#757575</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="md_theme_dark_primary">#81C784</color>
+    <color name="md_theme_dark_onPrimary">#1B5E20</color>
+    <color name="md_theme_dark_primaryContainer">#2E7D32</color>
+    <color name="md_theme_dark_onPrimaryContainer">#C8E6C9</color>
+
+    <color name="md_theme_dark_secondary">#64B5F6</color>
+    <color name="md_theme_dark_onSecondary">#0D47A1</color>
+    <color name="md_theme_dark_secondaryContainer">#1976D2</color>
+    <color name="md_theme_dark_onSecondaryContainer">#E3F2FD</color>
+
+    <color name="md_theme_dark_tertiary">#A1887F</color>
+    <color name="md_theme_dark_onTertiary">#3E2723</color>
+    <color name="md_theme_dark_tertiaryContainer">#6D4C41</color>
+    <color name="md_theme_dark_onTertiaryContainer">#EFEBE9</color>
+
+    <color name="md_theme_dark_error">#EF5350</color>
+    <color name="md_theme_dark_onError">#B71C1C</color>
+    <color name="md_theme_dark_errorContainer">#D32F2F</color>
+    <color name="md_theme_dark_onErrorContainer">#FFEBEE</color>
+
+    <color name="md_theme_dark_background">#1C1B1F</color>
+    <color name="md_theme_dark_onBackground">#E6E1E5</color>
+
+    <color name="md_theme_dark_surface">#1C1B1F</color>
+    <color name="md_theme_dark_onSurface">#E6E1E5</color>
+    <color name="md_theme_dark_surfaceVariant">#424242</color>
+    <color name="md_theme_dark_onSurfaceVariant">#BDBDBD</color>
+
+    <color name="md_theme_dark_outline">#9E9E9E</color>
+
+    <!-- Additional Custom Colors -->
+    <color name="hiking_green">#4CAF50</color>
+    <color name="mountain_brown">#795548</color>
+    <color name="sky_blue">#2196F3</color>
+    <color name="sun_yellow">#FFC107</color>
+    <color name="danger_red">#F44336</color>
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
